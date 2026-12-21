@@ -1,0 +1,11 @@
+customtkinter
+pillow
+python-docx
+openpyxl
+reportlab
+imageio-ffmpeg
+tkinterdnd2
+faster-whisper
+pypdf
+pdf2docx
+docx2pdf
