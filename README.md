@@ -1,2 +1,33 @@
-# preobrazovatel_V_Tekst
-preobrazovatel_V_Tekst(MP4)
+ВПИШИ В ТЕРМИНАЛ В PYCHARM (НАДО ТЕБЕ СКАЧАТЬ ЧТОБЫ РАБОТАЛО)
+pip install -r requirements.txt
+# 🗂 Универсальный преобразователь файлов
+
+Удобное приложение с графическим интерфейсом для преобразования файлов разных типов: видео, аудио, изображений и документов. Работает на Windows, macOS и Linux.
+
+## ✨ Возможности
+
+- **Перетаскивание файлов** мышкой в окно (Drag & Drop)
+- **Вставка пути из буфера** по `Ctrl+V`
+- **Автоопределение типа** файла и показ только подходящих форматов
+- **Тёмная современная тема** (CustomTkinter)
+- **Прогресс-бар** и цветные статусы выполнения
+
+### Поддерживаемые преобразования
+
+| Исходный файл | Во что можно преобразовать |
+|---|---|
+| **Видео** (MP4, MKV, AVI, MOV, WEBM, FLV, WMV, M4V) | MP4, MKV, AVI, WEBM, MOV, MP3, WAV, OGG, GIF, TXT (распознавание речи), SRT (субтитры) |
+| **Аудио** (MP3, WAV, OGG, FLAC, M4A, AAC, WMA) | MP3, WAV, OGG, FLAC, M4A, AAC, TXT (распознавание речи), SRT (субтитры) |
+| **Изображения** (PNG, JPG, JPEG, WEBP, BMP, GIF, TIFF, ICO) | PNG, JPG, WEBP, BMP, GIF, TIFF, ICO, PDF |
+| **Документы** (TXT, MD, HTML, JSON, CSV, DOCX, XLSX, PDF) | TXT, MD, HTML, JSON, CSV, DOCX, XLSX, PDF |
+
+> **DOCX → PDF** и **PDF → DOCX** выполняются с сохранением форматирования (через LibreOffice / MS Word / pdf2docx).
+
+---
+
+## 📦 Установка
+
+### 1. Убедитесь, что установлен Python
+Нужен **Python 3.8 или новее**. Проверить версию:
+```bash
+python --version
